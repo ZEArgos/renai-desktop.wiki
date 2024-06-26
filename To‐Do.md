@@ -4,6 +4,16 @@
 
 ---
 
+**Key**:
+
+"**(c)**" = An issue being worked on currently.  
+"**(v)**" = An issue to be completed before the next version is complete.
+
 **Engine Features**:
+- **(v)** Proper Windows Integration
+- **(c)** Texture Registration
+- **(v)** A Scene Renderer
+
 
 **Fixes**:
+- **(c)** Reliable Way of Finding Texture/Shader Nonexistence
