@@ -1,0 +1,1 @@
+This page is a part of Renai's official wiki on [its GitHub page](https://github.com/ZEArgos/renai-desktop/wiki/_new?wiki%5Bname%5D=_Footer). It is under the [Mozilla General Public License v2.0](https://github.com/ZEArgos/renai-desktop/blob/main/LICENSE.md).
