@@ -13,7 +13,7 @@
 - **(v)** Proper Windows Integration
 - **(c)** Texture Registration
 - **(v)** A Scene Renderer
-- **(v)** A PNG/JPEG Image Loader
+- **(v)** A Text Renderer
 
 
 **Fixes**:
