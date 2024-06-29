@@ -21,3 +21,4 @@
 - **(c)** Reliable Way of Finding Texture/Shader Nonexistence
 - **(v)** Binary Tree for Registered Texture Storage
 - **(v)** Change Most Pointers to Objects
+- **(v)** Establish the Difference Between Map and Linked List
