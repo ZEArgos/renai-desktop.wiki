@@ -14,7 +14,7 @@
 - **(c)** Texture Registration
 - **(v)** A Scene Renderer
 - **(v)** A Text Renderer
-- **(v)** 'No-Asset Shipping' Write All Assets During First Run
+- **(v)** 'No-Asset Shipping' Write All Assets To Batch Files With Secondary Executable
 
 
 **Fixes**:
