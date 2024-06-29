@@ -22,3 +22,4 @@
 - **(v)** Binary Tree for Registered Texture Storage
 - **(v)** Change Most Pointers to Objects
 - **(v)** Establish the Difference Between Map and Linked List
+- **(v)** Draw Out a Graph of the Application to Better Visualize It
