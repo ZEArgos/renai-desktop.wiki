@@ -24,3 +24,4 @@
 - **(v)** Establish the Difference Between Map and Linked List
 - **(v)** Draw Out a Graph of the Application to Better Visualize It
 - **(v)** General Architecture Overhaul
+- **(v)** Scan Through For Unneeded / Redundant Variables
