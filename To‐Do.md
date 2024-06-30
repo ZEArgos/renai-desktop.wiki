@@ -15,6 +15,7 @@
 - **(v)** A Scene Renderer
 - **(v)** A Text Renderer
 - **(v)** 'No-Asset Shipping' Write All Assets To Batch Files With Secondary Executable
+- **(c)** Remove Needless Fault Tolerance at Low Level
 
 
 **Fixes**:
